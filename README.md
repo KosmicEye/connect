@@ -4,7 +4,7 @@ Static page served by GitHub Pages at `https://kosmiceye.github.io/connect/azure
 
 It is the one fixed redirect URI of the multi-tenant **KosmicEye Onboarding** app (TekYantra tenant).
 Microsoft sign-in can only return to a registered address, and every Marketplace install has its
-own portal host (`https://kosmiceye-<13 chars>.<region>.cloudapp.azure.com`), so Microsoft returns
+own portal host (`https://<portal name>.<region>.cloudapp.azure.com`, the name chosen on the install form), so Microsoft returns
 here and this page forwards the response to that portal's `/setup/connect` page.
 
 - The OAuth response stays in the URL fragment, which browsers never send to a server.

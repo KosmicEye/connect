@@ -12,8 +12,9 @@
 (function () {
   "use strict";
 
-  // Install portals: https://kosmiceye-<13 chars>.<region>.cloudapp.azure.com
-  var ALLOWED_ORIGIN = /^https:\/\/kosmiceye-[a-z0-9]{13}\.[a-z0-9]+\.cloudapp\.azure\.com$/;
+  // Install portals: https://<portal name>.<region>.cloudapp.azure.com, where the
+  // portal name is the Azure DNS label chosen on the install form (3-63 chars).
+  var ALLOWED_ORIGIN = /^https:\/\/[a-z][a-z0-9-]{1,61}[a-z0-9]\.[a-z0-9]+\.cloudapp\.azure\.com$/;
 
   function fail(text) {
     var el = document.getElementById("msg");
